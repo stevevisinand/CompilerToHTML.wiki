@@ -10,60 +10,72 @@ L’idée est de créer un langage qui permet de générer un site internet avec
 titleSite = "Mon Site" //variables
 
 //pages contient les pages générées
-pages += gallery;
-pages += index;
+pages = [gallery, index];
+//pages += index;
 
 element header monHead{ //element de page « head »
-    title-head : titleSite; //on peut utiliser des variables
-    color-head : "#FFFFF";
+    title : titleSite; //on peut utiliser des variables
+    color : "#FFFFF";
 }
 element nav monNav{
     "home" : index;
     "gallerie" : gallery;
 }
 
-element footer monFoot
+element footer monFoot{
+    title : "mon foot";
+    color : "#FAFAFA"
+    paragraph : "asfdasd";
+    copyright : "(c) mon copyright"
+}
 
 //définition d’une page, chaque page est considérée comme une variable
 page gallery{
 	//paramètres obligatoires
-	page-name : "ma galerie";
-	page-content : "sfsfsdfsdf";
-	page-addr : "/gallery.htm";
+	name : "ma galerie";
+	content : "sfsfsdfsdf";
+	addr : "/gallery.htm";
 
 	//éléments de page
-	page-header : monHead;
-	page-nav : monNav;
+	header : monHead;
+	nav : monNav;
+        footer : monFoot;
 }
 
 page index{
         //paramètres obligatoires
-	page-name : "home";
-	page-content : "sfsfsdfsdf";
-	page-addr : "/index.htm";
+	name : "home";
+	content : "sfsfsdfsdf";
+	addr : "/index.htm";
 
-	page-header : monHead;
-	page-nav : monNav;
+	header : monHead;
+	nav : monNav;
+        footer : monFoot;
 }
 
-gallery += page categorieGallerie1{
+
+page categorieGallerie1{
         //paramètres obligatoires
-	page-name : "gal1";
-	page-content : "sfsfsdfsdf";
-	page-addr : "/gal1.htm";
+	name : "gal1";
+	content : "sfsfsdfsdf";
+	addr : "/gal1.htm";
 
-	page-header : monHead;
-	page-nav : monNav;
+	header : monHead;
+	nav : monNav;
+        footer : monFoot;
 }
-
-gallery += page categorieGallerie2{
+page categorieGallerie2{
         //paramètres obligatoires
-	page-name : "gal2";
-	page-content : "sfsfsdfsdf";
-	page-addr : "/gal2.htm";
+	name : "gal2";
+	content : "sfsfsdfsdf";
+	addr : "/gal2.htm";
 
-	page-header : monHead;
-	page-nav : monNav;
+	header : monHead;
+	nav : monNav;
+        footer : monFoot;
 }
+
+gallery += categorieGallerie1;
+gallery += categorieGallerie2;
 
 ```

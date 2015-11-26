@@ -13,66 +13,57 @@ titleSite = "Mon Site" //variables
 pages += gallery;
 pages += index;
 
+element header monHead{ //element de page « head »
+    title-head : titleSite; //on peut utiliser des variables
+    color-head : "#FFFFF";
+}
+element nav monNav{
+    "home" : index;
+    "gallerie" : gallery;
+}
+
+element footer monFoot
+
 //définition d’une page, chaque page est considérée comme une variable
-gallery{
+page gallery{
 	//paramètres obligatoires
 	page-name : "ma galerie";
 	page-content : "sfsfsdfsdf";
-	page-addr : "/gallery.htm"
+	page-addr : "/gallery.htm";
 
 	//éléments de page
-	head : { //element de page « head »
-		title-head : titleSite; //on peut utiliser des variables
-		color-head : "#FFFFF";
-        }
-	
-	nav : { //element de page « navigation »
-		"home" : index;
-		"gallerie" : gallery;
-	}
+	page-header : monHead;
+	page-nav : monNav;
 }
 
-index{
-	title-head : titleSite;
-	color-head : "#FFFFF";
+page index{
+        //paramètres obligatoires
+	page-name : "home";
+	page-content : "sfsfsdfsdf";
+	page-addr : "/index.htm";
 
-        head : { //element de page « head »
-		title-head : titleSite; //on peut utiliser des variables
-		color-head : "#FFFFF";
-        }
-	nav : {
-		"home" : index;
-		"gallerie" : gallery;
-	}
-
+	page-header : monHead;
+	page-nav : monNav;
 }
 
-gallery += categorieGallerie1{
-        title-head : titleSite;
-	color-head : "#FFFFF";
+gallery += page categorieGallerie1{
+        //paramètres obligatoires
+	page-name : "gal1";
+	page-content : "sfsfsdfsdf";
+	page-addr : "/gal1.htm";
 
-        head : { //element de page « head »
-		title-head : titleSite; //on peut utiliser des variables
-		color-head : "#FFFFF";
-        }
-	nav : {
-		"home" : index;
-		"gallerie" : gallery;
-	}
+	page-header : monHead;
+	page-nav : monNav;
 }
 
-gallery += categorieGallerie2{
-        title-head : titleSite;
-	color-head : "#FFFFF";
+gallery += page categorieGallerie2{
+        //paramètres obligatoires
+	page-name : "gal2";
+	page-content : "sfsfsdfsdf";
+	page-addr : "/gal2.htm";
 
-        head : { //element de page « head »
-		title-head : titleSite; //on peut utiliser des variables
-		color-head : "#FFFFF";
-        }
-	nav : {
-		"home" : index;
-		"gallerie" : gallery;
-	}
+	page-header : monHead;
+	page-nav : monNav;
 }
 
 ```

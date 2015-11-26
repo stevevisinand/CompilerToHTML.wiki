@@ -24,7 +24,7 @@ gallery{
 	head : { //element de page « head »
 		title-head : titleSite; //on peut utiliser des variables
 		color-head : "#FFFFF";
-}
+        }
 	
 	nav : { //element de page « navigation »
 		"home" : index;
@@ -36,11 +36,10 @@ index{
 	title-head : titleSite;
 	color-head : "#FFFFF";
 
-head : { //element de page « head »
+        head : { //element de page « head »
 		title-head : titleSite; //on peut utiliser des variables
 		color-head : "#FFFFF";
-}
-
+        }
 	nav : {
 		"home" : index;
 		"gallerie" : gallery;

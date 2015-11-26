@@ -34,7 +34,7 @@ page gallery{
 	//paramètres obligatoires
 name : "ma galerie";
 	content : "sfsfsdfsdf";
-	addr : "/gallery.htm";
+	address : "/gallery.htm";
 
 	//éléments de page
 	header : monHead;
@@ -46,7 +46,7 @@ page index{
         //paramètres obligatoires
 	name : "home";
 	content : "sfsfsdfsdf";
-	addr : "/index.htm";
+	address : "/index.htm";
 
 	header : monHead;
 	nav : monNav;
@@ -58,7 +58,7 @@ page categorieGallerie1{
         //paramètres obligatoires
 	name : "gal1";
 	content : "sfsfsdfsdf";
-	addr : "/gal1.htm";
+	address : "/gal1.htm";
 
 	header : monHead;
 	nav : monNav;
@@ -68,7 +68,7 @@ page categorieGallerie2{
         //paramètres obligatoires
 	name : "gal2";
 	content : "sfsfsdfsdf";
-	addr : "/gal2.htm";
+	address : "/gal2.htm";
 
 	header : monHead;
 	nav : monNav;

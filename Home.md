@@ -13,9 +13,6 @@ titleSite = "Mon Site" //variables
 pages += gallery;
 pages += index;
 
-gallery += categorieGallerie1;
-gallery += categorieGallerie2;
-
 //définition d’une page, chaque page est considérée comme une variable
 gallery{
 	//paramètres obligatoires
@@ -50,7 +47,7 @@ index{
 
 }
 
-categorieGallerie1{
+gallery += categorieGallerie1{
         title-head : titleSite;
 	color-head : "#FFFFF";
 
@@ -64,7 +61,7 @@ categorieGallerie1{
 	}
 }
 
-categorieGallerie2{
+gallery += categorieGallerie2{
         title-head : titleSite;
 	color-head : "#FFFFF";
 

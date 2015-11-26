@@ -32,13 +32,13 @@ element footer monFoot{
 //définition d’une page, chaque page est considérée comme une variable
 page gallery{
 	//paramètres obligatoires
-	name : "ma galerie";
+name : "ma galerie";
 	content : "sfsfsdfsdf";
 	addr : "/gallery.htm";
 
 	//éléments de page
 	header : monHead;
-        nav : monNav;
+	nav : monNav;
         footer : monFoot;
 }
 

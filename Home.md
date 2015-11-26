@@ -38,7 +38,7 @@ page gallery{
 
 	//éléments de page
 	header : monHead;
-	nav : monNav;
+        nav : monNav;
         footer : monFoot;
 }
 

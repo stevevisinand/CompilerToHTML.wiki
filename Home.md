@@ -32,47 +32,47 @@ element footer monFoot{
 //définition d’une page, chaque page est considérée comme une variable
 page gallery{
 	//paramètres obligatoires
-name : "ma galerie";
+	name : "ma galerie";
 	content : "sfsfsdfsdf";
 	address : "/gallery.htm";
 
 	//éléments de page
 	header : monHead;
 	nav : monNav;
-        footer : monFoot;
+	footer : monFoot;
 }
 
 page index{
-        //paramètres obligatoires
+	//paramètres obligatoires
 	name : "home";
 	content : "sfsfsdfsdf";
 	address : "/index.htm";
 
 	header : monHead;
 	nav : monNav;
-        footer : monFoot;
+	footer : monFoot;
 }
 
 
 page categorieGallerie1{
-        //paramètres obligatoires
+	//paramètres obligatoires
 	name : "gal1";
 	content : "sfsfsdfsdf";
 	address : "/gal1.htm";
 
 	header : monHead;
 	nav : monNav;
-        footer : monFoot;
+	footer : monFoot;
 }
 page categorieGallerie2{
-        //paramètres obligatoires
+	//paramètres obligatoires
 	name : "gal2";
 	content : "sfsfsdfsdf";
 	address : "/gal2.htm";
 
 	header : monHead;
 	nav : monNav;
-        footer : monFoot;
+	footer : monFoot;
 }
 
 gallery += categorieGallerie1;

@@ -78,6 +78,11 @@ page gallery{
 gallery += galleryPaysages;
 ```
 
+## Site
+
+Le site est représenté par un document .site.
+Il peut définir les attributs : titleSite
+
 ## Keywords - Literals
 <pre>
 page

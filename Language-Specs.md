@@ -57,7 +57,7 @@ Pied du site web.
 
 ## Pages
 Une page est décrite par un nom de variable et une "signature" obligatoire.
-Elle doit définir : name, content, adress
+Elle doit définir : name, adress
 
 On peu appeler la méthode "print" dans une page afin d'imprimer des "element" dans la page, dans l'ordre des prints.
 
@@ -68,11 +68,11 @@ exemple :
 page gallery{
     //paramètres obligatoires
     name : "home";
-    content : "sfsfsdfsdf";
     address : "/index.htm";
 
     print monHead();
     print monNav();
+    print "contenu de la page";
     print monFoot(1);
 }
 gallery += galleryPaysages;
@@ -81,7 +81,6 @@ gallery += galleryPaysages;
 ## Site
 
 Le site est représenté par un document .site.
-Il peut définir les attributs : titleSite
 Les pages déclarée dans le fichier .site seront générées.
 
 ## Boucles
@@ -93,28 +92,33 @@ for(i=1;i<10;i++){
 }
 ```
 
+## Variables
+Portée délimitée par {}.
+Variables globales fonctionnelles.
+
+```html
+VAR_NAME = VALUE;
+```
 
 ## Keywords - Literals
-<pre>
 
-titleSite
+**page**      : "VARIABLE"
+name          : PAGE ATTRIBUT
+address       : PAGE ATTRIBUT
+content       : PAGE ATTRIBUT
 
-**page**
-name
-address
+**element**   : "ABSTRACT VARIABLE"
+_**nav**_     : "VARIABLE"
+_**header**_  : "VARIABLE"
+_**footer**_  : "VARIABLE"
 
-**element**
-_**nav**_
-_**header**_
-_**footer**_
-content
-title
-color
-text
-text-color
-paragraph
-copyright
-</pre>
+title         : HEADER ATTRIBUT
+color         : ELEMENT ATTRIBUT
+text          : HEADER, FOOTER ATTRIBUT
+text-color    : ELEMENT ATTRIBUT
+paragraph     : FOOTER ATTRIBUT
+copyright     : FOOTER ATTRIBUT
+
 
 
 ## Operators

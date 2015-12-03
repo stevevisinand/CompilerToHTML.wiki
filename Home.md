@@ -16,10 +16,17 @@ pages = [gallery, index];
 element header monHead(){ //element de page « head »
     title : titleSite; //on peut utiliser des variables
     color : "#FFFFF";
+    text-color : "#FAFAFA"
 }
 element nav monNav(){
-    "home" : index;
-    "gallerie" : gallery;
+    color : "#FFFFF"
+    text-color : "#FAFAFA"
+
+    menu : [
+       "home" : index,
+       "gallerie" : gallery,
+    ]
+    
 }
 
 element footer monFoot(i){

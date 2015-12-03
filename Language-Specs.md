@@ -121,16 +121,19 @@ copyright     : FOOTER ATTRIBUT <br/>
 <br/>
 
 
-## Operators
-<pre>
-;
-=
-+=
-[]
-{}
-()
-"
-:
-/
-//
-</pre>
+## Opérateurs
+| Opérateur | Fonction                                               |
+|-----------|--------------------------------------------------------|
+| ;         | Fin de ligne                                           |
+| =         | Affectation de variable                                |
+| +=        | Ajout d'une sous-page à une page                       |
+| []        | Définition d'un tableau associatif pour l'élément menu |
+| {}        | Block de code, délimitation de la portée de variables  |
+| ()        | Paramètres élément, for                                |
+| ""        | Délimitation chaine de caractère                       |
+| .         | Concaténation de deux chaines de caractères            |
+| :         | Affectation d'attributs "réservés" des éléments        |
+| /         | Opérateur de division sur variable nombre              |
+| *         | Opérateur de multiplication sur variable nombre        |
+| +         | Opérateur d'addition sur variable nombre               |
+| -         | Opérateur de soustraction sur variable nombre          |

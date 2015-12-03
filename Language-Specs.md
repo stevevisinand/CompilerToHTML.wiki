@@ -107,10 +107,10 @@ name          : PAGE ATTRIBUT <br/>
 address       : PAGE ATTRIBUT <br/>
 content       : PAGE ATTRIBUT <br/>
 <br/>
-**element**   : "ABSTRACT VARIABLE" <br/>
-_**nav**_     : "VARIABLE" <br/>
-_**header**_  : "VARIABLE" <br/>
-_**footer**_  : "VARIABLE" <br/>
+**element**   : "ABSTRACT" <br/>
+_**element nav**_     : "VARIABLE" <br/>
+_**element header**_  : "VARIABLE" <br/>
+_**element footer**_  : "VARIABLE" <br/>
 <br/>
 title         : HEADER ATTRIBUT <br/>
 color         : ELEMENT ATTRIBUT <br/>

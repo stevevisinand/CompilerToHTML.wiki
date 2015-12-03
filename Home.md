@@ -7,7 +7,7 @@ L’idée est de créer un langage qui permet de générer un site internet avec
 
 
 ```html
-titleSite : "Mon Site" //variables
+titleSite = "Mon Site" //variables
 
 element header monHead(){ //element de page « head »
     title : titleSite; //on peut utiliser des variables

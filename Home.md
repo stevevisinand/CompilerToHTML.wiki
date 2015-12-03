@@ -35,7 +35,6 @@ element footer monFoot(i){
 page gallery{
 	//paramètres obligatoires
 	name : "ma galerie";
-	content : "sfsfsdfsdf";
 	address : "/gallery.htm";
 
         print monHead();
@@ -49,7 +48,6 @@ page gallery{
 page index{
 	//paramètres obligatoires
 	name : "home";
-	content : "sfsfsdfsdf";
 	address : "/index.htm";
 
 	print monHead();
@@ -61,17 +59,16 @@ page index{
 page categorieGallerie1{
 	//paramètres obligatoires
 	name : "gal1";
-	content : "sfsfsdfsdf";
 	address : "/gal1.htm";
 
 	print monHead();
 	print monNav();
+        print "asdadasdasd";
 	print monFoot(1);
 }
 page categorieGallerie2{
 	//paramètres obligatoires
 	name : "gal2";
-	content : "sfsfsdfsdf";
 	address : "/gal2.htm";
 
 	print monHead();

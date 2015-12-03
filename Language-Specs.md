@@ -3,10 +3,9 @@
 ## Elements
 Tout les éléments peuvent être "print", les différentes spécifications des éléments nécessitent une "signature" différente pour être interprété. 
 
-element est un type abstrait et ne peu pas être créé ainsi, seul.
-Il faut un type spécifique :+1: 
+"element" est un type abstrait et ne peu pas être créé seul, il lui faut un type spécifique.
 
-Déclaration :
+**Déclaration :**
 
 ```html
 element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){

@@ -130,11 +130,7 @@ copyright     : FOOTER ATTRIBUT <br/>
 {}
 ()
 "
-'
-.
 :
-;
 /
 //
-\
 </pre>

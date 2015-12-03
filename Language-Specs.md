@@ -96,17 +96,22 @@ for(i=1;i<10;i++){
 
 ## Keywords - Literals
 <pre>
-page
-element
-nav
-header
-footer
+
+titleSite
+
+**page**
+name
+address
+
+**element**
+_**nav**_
+_**header**_
+_**footer**_
 content
 title
 color
 text
-name
-address
+text-color
 paragraph
 copyright
 </pre>

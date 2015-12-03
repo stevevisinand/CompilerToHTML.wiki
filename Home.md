@@ -13,20 +13,26 @@ titleSite = "Mon Site" //variables
 pages = [gallery, index];
 //pages += index;
 
-element header monHead{ //element de page « head »
+element header monHead(){ //element de page « head »
     title : titleSite; //on peut utiliser des variables
     color : "#FFFFF";
 }
-element nav monNav{
+element nav monNav(){
     "home" : index;
     "gallerie" : gallery;
 }
 
-element footer monFoot{
-    title : "mon foot";
+element footer monFoot(i){
+    title : "mon foot"+i;
     color : "#FAFAFA"
     paragraph : "asfdasd";
     copyright : "(c) mon copyright"
+}
+
+function printStruct(i){
+    print monHead();
+    print monNav();
+    print monFoot(i);
 }
 
 //définition d’une page, chaque page est considérée comme une variable
@@ -37,9 +43,9 @@ page gallery{
 	address : "/gallery.htm";
 
 	//éléments de page
-	header : monHead;
-	nav : monNav;
-	footer : monFoot;
+        for(i=1;i<10;i++){ //inutile dans ce cas là
+            printStruct(i);
+        }
 }
 
 page index{
@@ -48,9 +54,9 @@ page index{
 	content : "sfsfsdfsdf";
 	address : "/index.htm";
 
-	header : monHead;
-	nav : monNav;
-	footer : monFoot;
+	print monHead();
+	print monNav();
+	print monFoot(1);
 }
 
 
@@ -60,9 +66,9 @@ page categorieGallerie1{
 	content : "sfsfsdfsdf";
 	address : "/gal1.htm";
 
-	header : monHead;
-	nav : monNav;
-	footer : monFoot;
+	print monHead();
+	print monNav();
+	print monFoot(1);
 }
 page categorieGallerie2{
 	//paramètres obligatoires
@@ -70,9 +76,9 @@ page categorieGallerie2{
 	content : "sfsfsdfsdf";
 	address : "/gal2.htm";
 
-	header : monHead;
-	nav : monNav;
-	footer : monFoot;
+	print monHead();
+	print monNav();
+	print monFoot(1);
 }
 
 gallery += categorieGallerie1;

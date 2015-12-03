@@ -103,22 +103,22 @@ VAR_NAME = VALUE;
 ## Keywords - Literals
 
 **page**      : "VARIABLE" <br/>
-name          : PAGE ATTRIBUT
-address       : PAGE ATTRIBUT
-content       : PAGE ATTRIBUT
-
-**element**   : "ABSTRACT VARIABLE"
-_**nav**_     : "VARIABLE"
-_**header**_  : "VARIABLE"
-_**footer**_  : "VARIABLE"
-
-title         : HEADER ATTRIBUT
-color         : ELEMENT ATTRIBUT
-text          : HEADER, FOOTER ATTRIBUT
-text-color    : ELEMENT ATTRIBUT
-paragraph     : FOOTER ATTRIBUT
-copyright     : FOOTER ATTRIBUT
-
+name          : PAGE ATTRIBUT <br/>
+address       : PAGE ATTRIBUT <br/>
+content       : PAGE ATTRIBUT <br/>
+<br/>
+**element**   : "ABSTRACT VARIABLE" <br/>
+_**nav**_     : "VARIABLE" <br/>
+_**header**_  : "VARIABLE" <br/>
+_**footer**_  : "VARIABLE" <br/>
+<br/>
+title         : HEADER ATTRIBUT <br/>
+color         : ELEMENT ATTRIBUT <br/>
+text          : HEADER, FOOTER ATTRIBUT <br/>
+text-color    : ELEMENT ATTRIBUT <br/>
+paragraph     : FOOTER ATTRIBUT <br/>
+copyright     : FOOTER ATTRIBUT <br/>
+<br/>
 
 
 ## Operators

@@ -100,25 +100,28 @@ Variables globales fonctionnelles.
 VAR_NAME = VALUE;
 ```
 
-## Keywords - Literals
+## Mots clés
 
-**page**      : "VARIABLE" <br/>
-name          : PAGE ATTRIBUT <br/>
-address       : PAGE ATTRIBUT <br/>
-content       : PAGE ATTRIBUT <br/>
-<br/>
-**element**   : "ABSTRACT" <br/>
-_**element nav**_     : "VARIABLE" <br/>
-_**element header**_  : "VARIABLE" <br/>
-_**element footer**_  : "VARIABLE" <br/>
-<br/>
-title         : HEADER ATTRIBUT <br/>
-color         : ELEMENT ATTRIBUT <br/>
-text          : HEADER, FOOTER ATTRIBUT <br/>
-text-color    : ELEMENT ATTRIBUT <br/>
-paragraph     : FOOTER ATTRIBUT <br/>
-copyright     : FOOTER ATTRIBUT <br/>
-<br/>
+| Mot clé   | Type                                                   |
+|-----------|--------------------------------------------------------|
+| page      | "VARIABLE"                                             |
+|-----------|--------------------------------------------------------|
+| name      | PAGE ATTRIBUT                                          |
+| adress    | PAGE ATTRIBUT                                          |
+| content   | PAGE ATTRIBUT                                          |
+|           |                                                        |
+| element   | "ABSTRACT"                                             |
+|-----------|--------------------------------------------------------|
+| nav       | "VARIABLE"                                             |
+| header    | "VARIABLE"                                             |
+| footer    | "VARIABLE"                                             |
+|           |                                                        |
+| titile    |  HEADER ATTRIBUT                                       |
+| color     |  ELEMENT ATTRIBUT                                      |
+| text      |  HEADER, FOOTER ATTRIBUT                               |
+| text-color|  HEADER, FOOTER ATTRIBUT                               |
+| paragraph |  FOOTER ATTRIBUT                                       |
+| copyright |  FOOTER ATTRIBUT                                       |
 
 
 ## Opérateurs

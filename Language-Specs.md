@@ -52,6 +52,26 @@ Pied du site web.
 * SIGNATURE_ELEMENT : title ,color, text-color, paragraph (text), copyright (text)
 
 
+## Pages
+Une page est décrite par un nom de variable et une "signature" obligatoire.
+Elle doit définir : name, content, adress
+
+On peu appeler la méthode "print" dans une page afin d'imprimer des "element" dans la page, dans l'ordre des prints.
+
+On peu ajouter des sous-pages à une page pour créer un hiérarchie dans la navigation avec l'opérateur "+="
+
+page gallery{
+    //paramètres obligatoires
+    name : "home";
+    content : "sfsfsdfsdf";
+    address : "/index.htm";
+
+    print monHead();
+    print monNav();
+    print monFoot(1);
+}
+gallery += galleryPaysages;
+
 ## Keywords - Literals
 <pre>
 page

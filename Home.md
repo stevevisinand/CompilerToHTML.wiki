@@ -16,24 +16,23 @@ pages = [gallery, index];
 element header monHead(){ //element de page « head »
     title : titleSite; //on peut utiliser des variables
     color : "#FFFFF";
-    text-color : "#FAFAFA"
+    text-color : "#FAFAFA";
 }
 element nav monNav(){
-    color : "#FFFFF"
-    text-color : "#FAFAFA"
+    color : "#FFFFF";
+    text-color : "#FAFAFA";
 
     menu : [
        "home" : index,
        "gallerie" : gallery,
-    ]
-    
+    ];
 }
 
 element footer monFoot(i){
     title : "mon foot"+i;
-    color : "#FAFAFA"
+    color : "#FAFAFA";
     paragraph : "asfdasd";
-    copyright : "(c) mon copyright"
+    copyright : "(c) mon copyright";
 }
 
 //définition d’une page, chaque page est considérée comme une variable

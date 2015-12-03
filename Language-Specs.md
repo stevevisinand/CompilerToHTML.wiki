@@ -102,7 +102,7 @@ VAR_NAME = VALUE;
 
 ## Keywords - Literals
 
-**page**      : "VARIABLE"
+**page**      : "VARIABLE" <br/>
 name          : PAGE ATTRIBUT
 address       : PAGE ATTRIBUT
 content       : PAGE ATTRIBUT

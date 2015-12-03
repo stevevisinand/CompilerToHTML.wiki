@@ -9,7 +9,7 @@ L’idée est de créer un langage qui permet de générer un site internet avec
 ```html
 titleSite = "Mon Site" //variables
 
-element header monHead(){ //element de page « head »
+element header monHead(){ //element de page head
     title : titleSite; //on peut utiliser des variables
     color : "#FFFFF";
     text-color : "#FAFAFA";

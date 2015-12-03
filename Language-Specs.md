@@ -7,11 +7,12 @@ element est un type abstrait et ne peu pas être créé ainsi, seul.
 Il faut un type spécifique :+1: 
 
 Déclaration :
-''
+
+`
 element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
      SIGNATURE_ELEMENT
 }
-''
+`
 
 ### elements possibles
 #### header

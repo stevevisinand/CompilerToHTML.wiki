@@ -32,6 +32,8 @@ Menu du site web.
 * TYPE_SPECIFIQUE : header
 * SIGNATURE_ELEMENT : color, text-color, menu
 
+"menu" décrit l'apparence du menu du site internet, le texte des cases éléments du menu et la page cible.
+
 ```html
 element nav monNav(){
     color : "#FFFFF";
@@ -44,6 +46,10 @@ element nav monNav(){
 }
 ```
 
+#### footer
+Pied du site web.
+* TYPE_SPECIFIQUE : footer
+* SIGNATURE_ELEMENT : title ,color, text-color, paragraph (text), copyright (text)
 
 
 ## Keywords - Literals

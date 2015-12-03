@@ -84,6 +84,15 @@ Le site est représenté par un document .site.
 Il peut définir les attributs : titleSite
 Les pages déclarée dans le fichier .site seront générées.
 
+## Boucles
+
+### FOR
+```html
+for(i=1;i<10;i++){
+   print monFoot(i);
+}
+```
+
 
 ## Keywords - Literals
 <pre>

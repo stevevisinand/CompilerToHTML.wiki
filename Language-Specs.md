@@ -82,6 +82,8 @@ gallery += galleryPaysages;
 
 Le site est représenté par un document .site.
 Il peut définir les attributs : titleSite
+Les pages déclarée dans le fichier .site seront générées.
+
 
 ## Keywords - Literals
 <pre>

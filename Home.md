@@ -39,7 +39,6 @@ page gallery{
         print monHead();
         print monNav();
         
-	//éléments de page
         for(i=1;i<10;i++){
             print monFoot(i);
         }

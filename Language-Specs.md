@@ -1,15 +1,17 @@
 # Language Specifications
 
 ## Elements
-Tout les éléments peuvent être "print", les différentes spécifications des éléments nécessitent une "signature" différente pour être interprété. 
+Tout les éléments peuvent être "print", les différentes spécifications des éléments nécessitent certains "attributs" différents pour être interprété. 
 
 "element" est un type abstrait et ne peu pas être créé seul, il lui faut un type spécifique.
+
+On peu passer des variable à un "element" entre les parenthèses. On pourra ensuite utiliser ces variables pour les concaténer à des "attributs" de notre element.
 
 **Déclaration :**
 
 ```html
 element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
-     SIGNATURE_ELEMENT
+     ATTRIBUTES
 }
 ```
 
@@ -17,7 +19,7 @@ element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
 #### header
 En-tête du site.
 * TYPE_SPECIFIQUE : header
-* SIGNATURE_ELEMENT : title, color, text-color
+* ATTRIBUTES : title, color, text-color
 
 exemple : 
 ```html
@@ -30,7 +32,7 @@ element header monHead(varTitle){ //element de page « head »
 #### nav
 Menu du site web.
 * TYPE_SPECIFIQUE : header
-* SIGNATURE_ELEMENT : color, text-color, menu
+* ATTRIBUTES : color, text-color, menu
 
 "menu" décrit l'apparence du menu du site internet, le texte des cases éléments du menu et la page cible.
 
@@ -49,7 +51,7 @@ element nav monNav(){
 #### footer
 Pied du site web.
 * TYPE_SPECIFIQUE : footer
-* SIGNATURE_ELEMENT : title ,color, text-color, paragraph (text), copyright (text)
+* ATTRIBUTES : title ,color, text-color, paragraph (text), copyright (text)
 
 
 ## Pages

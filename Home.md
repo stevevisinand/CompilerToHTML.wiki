@@ -29,12 +29,6 @@ element footer monFoot(i){
     copyright : "(c) mon copyright"
 }
 
-function printStruct(i){
-    print monHead();
-    print monNav();
-    print monFoot(i);
-}
-
 //définition d’une page, chaque page est considérée comme une variable
 page gallery{
 	//paramètres obligatoires
@@ -42,9 +36,12 @@ page gallery{
 	content : "sfsfsdfsdf";
 	address : "/gallery.htm";
 
+        print monHead();
+        print monNav();
+        
 	//éléments de page
-        for(i=1;i<10;i++){ //inutile dans ce cas là
-            printStruct(i);
+        for(i=1;i<10;i++){
+            print monFoot(i);
         }
 }
 

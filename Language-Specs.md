@@ -17,7 +17,7 @@ element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
 #### header
 En-tête du site.
 * TYPE_SPECIFIQUE : header
-* SIGNATURE_ELEMENT : title, color
+* SIGNATURE_ELEMENT : title, color, text-color
 
 exemple : 
 ```html
@@ -26,6 +26,25 @@ element header monHead(varTitle){ //element de page « head »
     color : "#FFFFF";
 }
 ```
+
+#### nav
+Menu du site web.
+* TYPE_SPECIFIQUE : header
+* SIGNATURE_ELEMENT : color, text-color, menu
+
+```html
+element nav monNav(){
+    color : "#FFFFF";
+    text-color : "#FAFAFA";
+
+    menu : [
+       "home" : index, //index contient la page "index"
+       "gallerie" : gallery,
+    ];
+}
+```
+
+
 
 ## Keywords - Literals
 <pre>

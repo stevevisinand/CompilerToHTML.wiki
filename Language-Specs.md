@@ -21,8 +21,8 @@ SIGNATURE_ELEMENT : title, color
 
 exemple : 
 ```html
-element header monHead(){ //element de page « head »
-    title : titleSite; //on peut utiliser des variables
+element header monHead(varTitle){ //element de page « head »
+    title : varTitle; //on peut utiliser des variables
     color : "#FFFFF";
 }
 ```

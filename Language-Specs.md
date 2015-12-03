@@ -20,12 +20,12 @@ TYPE_SPECIFIQUE : header
 SIGNATURE_ELEMENT : title, color
 
 exemple : 
-''
+```html
 element header monHead(){ //element de page « head »
     title : titleSite; //on peut utiliser des variables
     color : "#FFFFF";
 }
-''
+```
 
 ## Keywords - Literals
 <pre>

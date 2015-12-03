@@ -36,6 +36,7 @@ Menu du site web.
 
 "menu" décrit l'apparence du menu du site internet, le texte des cases éléments du menu et la page cible.
 
+exemple :
 ```html
 element nav monNav(){
     color : "#FFFFF";
@@ -62,6 +63,8 @@ On peu appeler la méthode "print" dans une page afin d'imprimer des "element" d
 
 On peu ajouter des sous-pages à une page pour créer un hiérarchie dans la navigation avec l'opérateur "+="
 
+exemple :
+```html
 page gallery{
     //paramètres obligatoires
     name : "home";
@@ -73,6 +76,7 @@ page gallery{
     print monFoot(1);
 }
 gallery += galleryPaysages;
+```
 
 ## Keywords - Literals
 <pre>

@@ -8,11 +8,11 @@ Il faut un type spécifique :+1:
 
 Déclaration :
 
-`
+```html
 element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
      SIGNATURE_ELEMENT
 }
-`
+```
 
 ### elements possibles
 #### header

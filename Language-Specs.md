@@ -16,8 +16,8 @@ element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
 ### elements possibles
 #### header
 En-tête du site.
-TYPE_SPECIFIQUE : header
-SIGNATURE_ELEMENT : title, color
+* TYPE_SPECIFIQUE : header
+* SIGNATURE_ELEMENT : title, color
 
 exemple : 
 ```html

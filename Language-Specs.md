@@ -18,7 +18,7 @@ element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
 #### header
 En-tête du site.
 * TYPE_SPECIFIQUE : header
-* ATTRIBUTES : title, color, text-color
+* ATTRIBUTES : title, color, text_color
 
 exemple : 
 ```html
@@ -31,7 +31,7 @@ element header monHead(varTitle){ //element de page « head »
 #### nav
 Menu du site web.
 * TYPE_SPECIFIQUE : header
-* ATTRIBUTES : color, text-color, menu
+* ATTRIBUTES : color, text_color, menu
 
 "menu" décrit l'apparence du menu du site internet, le texte des cases éléments du menu et la page cible.
 
@@ -39,7 +39,7 @@ exemple :
 ```html
 element nav monNav(){
     color : "#FFFFF";
-    text-color : "#FAFAFA";
+    text_color : "#FAFAFA";
 
     menu : [
        "home" : index, //index contient la page "index"
@@ -51,7 +51,7 @@ element nav monNav(){
 #### footer
 Pied du site web.
 * TYPE_SPECIFIQUE : footer
-* ATTRIBUTES : title ,color, text-color, paragraph (text), copyright (text)
+* ATTRIBUTES : title ,color, text_color, paragraph (text), copyright (text)
 
 
 ## Pages
@@ -118,7 +118,7 @@ VAR_NAME = VALUE;
 | titile    |  HEADER ATTRIBUT                                       |
 | color     |  ELEMENT ATTRIBUT                                      |
 | text      |  HEADER, FOOTER ATTRIBUT                               |
-| text-color|  HEADER, FOOTER ATTRIBUT                               |
+| text_color|  HEADER, FOOTER ATTRIBUT                               |
 | paragraph |  FOOTER ATTRIBUT                                       |
 | copyright |  FOOTER ATTRIBUT                                       |
 

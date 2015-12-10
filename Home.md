@@ -12,11 +12,11 @@ titleSite = "Mon Site" //variables
 element header monHead(){ //element de page head
     title : titleSite; //on peut utiliser des variables
     color : "#FFFFF";
-    text-color : "#FAFAFA";
+    text_color : "#FAFAFA";
 }
 element nav monNav(){
     color : "#FFFFF";
-    text-color : "#FAFAFA";
+    text_color : "#FAFAFA";
 
     menu : [
        "home" : index,

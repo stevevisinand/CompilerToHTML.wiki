@@ -31,24 +31,24 @@ element footer monFoot(i){
     copyright : "(c) mon copyright";
 }
 
-//définition d’une page, chaque page est considérée comme une variable
+//definition d une page, chaque page est consideree comme une variable
 page gallery{
-	//paramètres obligatoires
+	//parametres obligatoires
 	name : "ma galerie";
-	address : "/gallery.htm";
+	address : "/gallery.htm";
 
         print monHead();
         print monNav();
-        
+
         for(i=1;i<10;i++){
             print monFoot(i);
         }
 }
 
 page index{
-	//paramètres obligatoires
+	//parametres obligatoires
 	name : "home";
-	address : "/index.htm";
+	address : "/index.htm";
 
 	print monHead();
 	print monNav();
@@ -57,9 +57,9 @@ page index{
 
 
 page categorieGallerie1{
-	//paramètres obligatoires
+	//parametres obligatoires
 	name : "gal1";
-	address : "/gal1.htm";
+	address : "/gal1.htm";
 
 	print monHead();
 	print monNav();
@@ -67,9 +67,9 @@ page categorieGallerie1{
 	print monFoot(1);
 }
 page categorieGallerie2{
-	//paramètres obligatoires
+	//parametres obligatoires
 	name : "gal2";
-	address : "/gal2.htm";
+	address : "/gal2.htm";
 
 	print monHead();
 	print monNav();

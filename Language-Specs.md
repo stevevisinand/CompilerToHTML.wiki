@@ -10,10 +10,12 @@ On peu passer des variable à un "element" entre les parenthèses. On pourra ens
 **Déclaration :**
 
 ```html
-element TYPE_SPECIFIQUE NOM_ELEMENT([VAR_OPTIONNELLE1 [, VAR_OPTIONNELLE2]]){
+element TYPE_SPECIFIQUE NOM_ELEMENT{
      ATTRIBUTES
 }
 ```
+Edit: **PLY ne permet pas de définir une grammaire contenant plusieurs "literals" à la suite.** (){} devient {}
+
 
 #### header
 En-tête du site.
@@ -22,8 +24,8 @@ En-tête du site.
 
 exemple : 
 ```html
-element header monHead(varTitle){ //element de page « head »
-    title : varTitle; //on peut utiliser des variables
+element header monHead{ //element de page « head »
+    title : varTitle;
     color : "#FFFFF";
 }
 ```
@@ -37,7 +39,7 @@ Menu du site web.
 
 exemple :
 ```html
-element nav monNav(){
+element nav monNav{
     color : "#FFFFF";
     text_color : "#FAFAFA";
 
